@@ -34,6 +34,12 @@ Example:
 
 Whenever the AI slips in something false, add a pattern for it. That mistake can't get through again.
 
+**Try it first:** run the checker on the sample letter, which has false claims planted in it:
+
+    python3 scripts/claims_check.py cover-letter examples/cover-letter-draft.example.md --facts examples/verified-facts.example.md
+
+You should see 3 FAIL and 1 WARN. Once your own file is ready, leave out `--facts` and it uses `verified-facts.md`.
+
 ## 3. Write your voice guide
 
 The voice guide makes every cover letter sound like you rather than like an AI.
