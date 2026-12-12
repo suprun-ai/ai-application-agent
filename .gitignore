@@ -1,0 +1,10 @@
+# Your personal profile: never commit these
+/verified-facts.md
+/voice-guide.md
+
+# Generated applications
+output/
+
+# System and Python files
+.DS_Store
+__pycache__/
