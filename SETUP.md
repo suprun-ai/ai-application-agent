@@ -5,7 +5,7 @@ This guide sets up your own profile so the agent writes in your voice and only c
 ## 1. What you need
 
 - **Claude Code**, which runs the slash commands
-- **Python 3** with these packages: `pip install python-docx lxml pypdf`
+- **Python 3** with the packages in requirements.txt: `pip install -r requirements.txt`
 - **Microsoft Word on macOS**, which the PDF export uses. Without Word you can still build and check the .docx files, then export them yourself.
 - About an hour to write your verified-facts file and voice guide. You only do this once.
 
