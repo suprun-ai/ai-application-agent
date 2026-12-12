@@ -6,4 +6,5 @@ As a team leader at Northside Books, I served about 60 customers per shift and i
 
 I'm also fluent in Spanish, which would help with your new campaigns.
 
-Kind regards, Jane Doe
+Kind regards, 
+Jane Doe
